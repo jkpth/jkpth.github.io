@@ -279,6 +279,28 @@ a {
     color: var(--cyan);
 }
 
+.pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 12px 0 4px;
+    clear: both;
+}
+
+.pair img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    background: #111;
+}
+
+.pair figcaption {
+    margin-top: 6px;
+    color: var(--comment);
+    font-size: 0.85em;
+}
+
 @keyframes blink {
     50% {
         background: transparent;
@@ -310,6 +332,11 @@ a {
 
     .win-controls span {
         width: 36px;
+    }
+
+    .pair {
+        grid-template-columns: 1fr;
+        gap: 14px;
     }
 }
 
