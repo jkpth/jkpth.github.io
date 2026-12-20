@@ -279,26 +279,32 @@ a {
     color: var(--cyan);
 }
 
-.pair {
+.strip {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
     margin: 12px 0 4px;
     clear: both;
 }
 
-.pair img {
+.strip img {
     display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
     border: 1px solid var(--line);
     background: #111;
 }
 
-.pair figcaption {
+.strip figcaption {
     margin-top: 6px;
     color: var(--comment);
-    font-size: 0.85em;
+    font-size: 0.8em;
+    line-height: 1.4;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 @keyframes blink {
@@ -334,9 +340,15 @@ a {
         width: 36px;
     }
 
-    .pair {
+    .strip {
         grid-template-columns: 1fr;
         gap: 14px;
+    }
+
+    .strip figcaption {
+        white-space: normal;
+        overflow: visible;
+        text-overflow: unset;
     }
 }
 
